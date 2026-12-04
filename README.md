@@ -31,3 +31,7 @@ A beginner developer ecosystem portfolio that collects the work from all four la
 ## Screenshots
 
 ![Backup demo](Screenshots/backup_demo.png)
+
+![GitHub profile](Screenshots/github_profile.png)
+
+![LinkedIn profile](Screenshots/linkedin_profile.png)
