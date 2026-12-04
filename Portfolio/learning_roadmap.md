@@ -11,7 +11,7 @@
 - Web basics (HTML, CSS, JavaScript)
 
 ## Semester 3 onwards
-- Specialisation track: Full-Stack Development
+- Specialisation track (tentative, to be confirmed after Semester 2): Full-Stack Development
 
 ## Certification (before the end of Semester 2)
 - HackerRank Python (Basic) certificate
